@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student CGPA Record</title>
+</head>
+<body>
+
+<table border="1" cellpadding="10" cellspacing="5">
+
+    <caption><b>Student 4-Year (8 Semester) CGPA Record</b></caption>
+
+    <thead>
+        <tr>
+            <th rowspan="2">Student Name</th>
+            <th colspan="8">Semester CGPA</th>
+        </tr>
+        <tr>
+            <th>Sem 1</th>
+            <th>Sem 2</th>
+            <th>Sem 3</th>
+            <th>Sem 4</th>
+            <th>Sem 5</th>
+            <th>Sem 6</th>
+            <th>Sem 7</th>
+            <th>Sem 8</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Shagun</td>
+            <td>8.9</td>
+            <td>9.1</td>
+            <td>9.0</td>
+            <td>9.2</td>
+            <td>9.3</td>
+            <td>9.4</td>
+            <td>9.5</td>
+            <td>9.6</td>
+        </tr>
+
+        <tr>
+            <td>Prajwal</td>
+            <td>10</td>
+            <td>10</td>
+            <td>10</td>
+            <td>10</td>
+            <td>10</td>
+            <td>10</td>
+            <td>10</td>
+            <td>10</td>
+        </tr>
+
+        <tr>
+            <td>Devanshi</td>
+            <td>8.2</td>
+            <td>8.5</td>
+            <td>8.7</td>
+            <td>8.8</td>
+            <td>8.9</td>
+            <td>9.0</td>
+            <td>9.1</td>
+            <td>9.2</td>
+        </tr>
+
+        <tr>
+            <td>Rajshree</td>
+            <td>7.8</td>
+            <td>8.0</td>
+            <td>8.1</td>
+            <td>8.3</td>
+            <td>8.4</td>
+            <td>8.6</td>
+            <td>8.7</td>
+            <td>8.8</td>
+        </tr>
+
+        <tr>
+            <td>Kostubhi</td>
+            <td>8.5</td>
+            <td>8.6</td>
+            <td>8.8</td>
+            <td>8.9</td>
+            <td>9.0</td>
+            <td>9.1</td>
+            <td>9.2</td>
+            <td>9.3</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <th colspan="9">Total Students: 5 | Academic Duration: 4 Years (8 Semesters)</th>
+        </tr>
+    </tfoot>
+
+</table>
+
+</body>
+</html>
